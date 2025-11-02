@@ -1,0 +1,45 @@
+h1
+{
+    font-size: 30px;
+    color: green;
+    font-family: 'Courier New', Courier, monospace;
+    text-transform: uppercase;
+}
+h2
+{
+    color:red;
+    font-family:'Courier New', Courier, monospace;
+    text-transform: uppercase;
+}
+#Virtual
+{
+    color:red;
+}
+#time
+{
+    color:white;
+}
+a
+{
+    color:green;
+}
+
+p
+{
+    width: 768px; 
+    
+}
+body
+{
+    color:red;
+    background-color: black;
+}
+img
+{
+    width:200px;
+    border-bottom: dashed;
+}
+li
+{
+    color:green;
+}
